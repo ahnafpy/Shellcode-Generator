@@ -1,5 +1,5 @@
-input_path = r"C:\Users\Administrator\Downloads\donut_v1.1\loader.bin"
-output_path = r"C:\Users\Administrator\Desktop\Shellcode.txt"
+input_path = r"C:\Users\Administrator\Downloads\donut_v1.1\loader.bin"  # replace with your desired donut bin file
+output_path = r"C:\Users\Administrator\Desktop\Shellcode.txt"   # output path according to your need
 
 with open(input_path, "rb") as f:
     content = f.read()
@@ -14,6 +14,7 @@ with open(output_path, "w") as out:
         else:
             out.write(f"    {line_str},\n")
     out.write("};\n")
-    out.write(f"unsigned int shellcode_len = sizeof(shellcode);\n")
+    out.write(f"unsigned int shellcode_len = sizeof(shellcode);\n") 
 
 print(f"C++ shellcode array written to {output_path}")
+
